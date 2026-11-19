@@ -1,9 +1,9 @@
 ---
 title: "Water Heater Installation in Bradenton, FL | Rapid Water Heater LLC"
-description: "Same-day water heater installation & plumbing in Bradenton, FL — downtown to East Bradenton. Licensed & family-owned. Call 941-393-1313."
+description: "Same-day water heater installation and plumbing in Bradenton, FL. From downtown to East Bradenton. Licensed and family-owned. Call 941-393-1313."
 name: "Bradenton, FL"
 heading: "Water Heater Installation & Plumbing in Bradenton, FL"
-summary: "Rapid Water Heater LLC installs and services water heaters for homeowners across Bradenton — from the neighborhoods near the Manatee River and downtown Riverwalk to the newer communities further east."
+summary: "Rapid Water Heater LLC puts in and fixes water heaters all over Bradenton. We work near the Manatee River and the downtown Riverwalk. We work in the newer homes out east, too."
 order: 2
 city: "Bradenton"
 region: "FL"
@@ -14,7 +14,7 @@ updatedAt: 2026-10-31
     <div class="container">
       <div class="breadcrumbs"><a href="/">Home</a><span class="sep">/</span><a href="/locations">Service Areas</a><span class="sep">/</span><span aria-current="page">Bradenton</span></div>
       <h1>Water Heater Installation &amp; Plumbing in Bradenton, FL</h1>
-      <p>Rapid Water Heater LLC installs and services water heaters for homeowners across Bradenton — from the neighborhoods near the Manatee River and downtown Riverwalk to the newer communities further east.</p>
+      <p>We put in and fix water heaters all over Bradenton. We work near the Manatee River and the downtown Riverwalk. We work in the newer homes out east, too.</p>
       <div class="hero-actions" style="margin-top:24px;">
         <a class="btn btn-gold" href="tel:+19413931313" onclick="if(typeof gtag==='function')gtag('event','call_click',{'event_category':'engagement','event_label':'area_bradenton_hero_phone_button'})">Call 941-393-1313</a>
         <a class="btn btn-outline-light" href="/contact">Request a Free Estimate</a>
@@ -25,12 +25,12 @@ updatedAt: 2026-10-31
     <div class="container split">
       <div>
         <span class="kicker">Serving Bradenton, FL</span>
-        <h2>Riverfront Homes to Growing East Bradenton Neighborhoods</h2>
-        <p>Bradenton has grown outward from its historic riverfront core near the Bradenton Riverwalk into fast-expanding neighborhoods toward Lakewood Ranch and State Road 64. That growth means we see a wide mix of water heater setups here: older tank systems tucked into garages near downtown and Village of the Arts, and larger-capacity units in newer homes built for bigger households further east.</p>
-        <p>We size every installation to the home in front of us, not a one-size answer — a townhome near the river doesn't need the same system as a five-bathroom house near Lakewood Ranch, and we'll tell you honestly which end of that range your home falls into.</p>
+        <h2>From River Homes to Fast-Growing East Bradenton</h2>
+        <p>This city started as an old river town near the Bradenton Riverwalk. It has grown out from there. New homes keep spreading toward Lakewood Ranch and State Road 64. So we see lots of kinds of water heaters here. Near downtown and Village of the Arts, old tanks sit in garages. Out east, newer homes have bigger units. Those homes were built for bigger families.</p>
+        <p>We size every water heater to the house in front of us. One size does not fit all. A townhome near the river has small needs. A five-bathroom house near Lakewood Ranch has big ones. We'll tell you honestly where your house fits.</p>
         <ul class="icon-list">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg> Serving both downtown Bradenton and East Bradenton</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg> Same-day quotes whenever our schedule allows</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg> We serve downtown Bradenton and East Bradenton</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg> Same-day quotes when our schedule allows</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg> Licensed Florida plumbing contractor</li>
         </ul>
       </div>
@@ -57,25 +57,25 @@ updatedAt: 2026-10-31
         <div class="card service-card">
           <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="3" width="10" height="18" rx="4"></rect><path d="M9 8h6M9 12h6"></path></svg></div>
           <h3>Water Heater Installation</h3>
-          <p>Tank, tankless &amp; heat pump systems for homes across Bradenton.</p>
+          <p>Tank, tankless and heat pump units for homes all over Bradenton.</p>
           <a class="card-link" href="/services/water-heater-installation">Learn more<span class="visually-hidden"> about water heater installation</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"></path></svg></a>
         </div>
         <div class="card service-card">
           <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"></path></svg></div>
           <h3>Tankless Water Heaters</h3>
-          <p>On-demand hot water for larger East Bradenton households.</p>
+          <p>Hot water on demand for big East Bradenton families.</p>
           <a class="card-link" href="/services/tankless-water-heater-installation">Learn more<span class="visually-hidden"> about tankless water heaters</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"></path></svg></a>
         </div>
         <div class="card service-card">
           <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"></rect><path d="M16 2v4M8 2v4M3 10h18"></path></svg></div>
           <h3>Same-Day Water Heaters</h3>
-          <p>Fast quotes and installation when Bradenton homes lose hot water.</p>
+          <p>Fast quotes and installs when your house has no hot water.</p>
           <a class="card-link" href="/services/same-day-water-heaters">Learn more<span class="visually-hidden"> about same-day water heaters</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"></path></svg></a>
         </div>
         <div class="card service-card">
           <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 3a9 9 0 0 1 9 9M12 21a9 9 0 0 1-9-9M7 12a5 5 0 0 1 5-5M17 12a5 5 0 0 1-5 5"></path></svg></div>
           <h3>Drain Cleaning</h3>
-          <p>Clearing slow and clogged drains throughout Bradenton.</p>
+          <p>We clear slow and clogged drains all over Bradenton.</p>
           <a class="card-link" href="/services/drain-cleaning">Learn more<span class="visually-hidden"> about drain cleaning</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"></path></svg></a>
         </div>
       </div>
@@ -85,23 +85,23 @@ updatedAt: 2026-10-31
     <div class="container">
       <div class="content-block">
         <h2>Water Heater Installation Near Me in Bradenton, FL</h2>
-        <p>Homeowners near downtown Bradenton, the Manatee River, and neighborhoods stretching out toward Lakewood Ranch call us for the same reason: a straightforward, honest quote and a technician who shows up when they say they will. If you've searched "water heater installation near me" or "Bradenton plumbing contractor near me," we're a short drive away and can typically offer a same-day quote.</p>
-        <p>Bradenton's older housing stock near the river sometimes means tighter utility closets and less-common venting configurations, while the newer construction further east is more standardized but often calls for a larger-capacity system to keep up with bigger households. We walk every Bradenton customer through which category their home falls into before recommending a system, so you're not paying for more capacity than you need — or installing something that will leave you short on hot water.</p>
+        <p>Folks call us from downtown Bradenton and the Manatee River. They call from homes out toward Lakewood Ranch, too. They all want the same thing. They want a plain, honest quote. They want a tech who shows up when we say. Did you search "water heater installation near me"? Or "Bradenton plumbing contractor near me"? We are a short drive away. We can most often give you a same-day quote.</p>
+        <p>Older homes near the river can have tight closets. Their vents may be set up in odd ways. Newer homes out east are more alike. But they often need a bigger unit for bigger families. We show every Bradenton customer which kind of house they have. Only then do we suggest a unit. That way you don't pay for more than you need. And you don't end up short on hot water.</p>
         <h3>Water Heater Types We Install in Bradenton</h3>
         <ul>
-          <li>Traditional tank water heaters — gas &amp; electric</li>
+          <li>Standard tank water heaters, gas and electric</li>
           <li>Tankless (on-demand) water heaters</li>
           <li>Heat pump (hybrid) water heaters</li>
-          <li>Upgrades for larger East Bradenton households</li>
+          <li>Bigger units for large East Bradenton families</li>
         </ul>
-        <h3>Older Neighborhoods, Mid-Century Plumbing</h3>
-        <p>Bradenton is one of the older cities on this stretch of coast, and its established neighborhoods have the plumbing to match. Homes built through the mid-twentieth century commonly have cast iron drain lines, and in the oldest of them, galvanized steel supply lines. Both have finite lifespans that many of these homes have now reached or passed.</p>
-        <p>This shows up in predictable ways. Cast iron corrodes from the inside, gradually narrowing the pipe until drains that were fine for decades start backing up on a regular schedule — a pattern that no amount of clearing permanently fixes, because the pipe itself is the problem. Galvanized supply lines scale internally and restrict flow, which homeowners often mistake for a water heater problem when the pressure drops. Part of our job in these homes is telling you which of those you actually have, because replacing a water heater will not fix a supply line issue and we would rather you not spend money finding that out.</p>
-        <h3>Surface Water and Coastal Conditions</h3>
-        <p>Manatee County's public water supply comes substantially from surface water at Lake Manatee, supplemented by groundwater, while the City of Bradenton operates its own system drawing on Ward Lake. Either way, the water reaching most Bradenton homes carries enough dissolved mineral to leave sediment in the bottom of a tank water heater over the years, which is the usual culprit behind popping sounds and slower recovery in an older unit.</p>
-        <p>Coastal exposure adds a second factor here that inland communities do not deal with to the same degree. Salt air is hard on exterior metal, and in homes near the water we pay closer attention to the condition of fittings, connectors, and the exterior of the tank itself. A unit that looks fine at a glance can have corrosion developing at the connections, and catching it during a routine visit is considerably cheaper than discovering it when a fitting fails.</p>
+        <h3>Older Bradenton Homes, Older Plumbing</h3>
+        <p>It is one of the older cities on this coast. Its older streets have plumbing to match. Many homes here were built in the mid-1900s. They often have cast iron drain lines. The oldest ones may have steel water lines. Both kinds of pipe wear out in time. In many of these homes, they now have.</p>
+        <p>The signs are easy to spot. Cast iron rusts from the inside. Slowly, the pipe gets narrow. Drains that were fine for decades start to back up a lot. Clearing them won't fix it for good. The pipe itself is the problem. Old steel water lines fill up with scale inside. That slows the flow. When the pressure drops, owners often blame the water heater. Part of our job is to tell you which problem you have. A new water heater won't fix a bad water line. We'd hate for you to pay to find that out.</p>
+        <h3>Lake Water and Salt Air</h3>
+        <p>Much of Manatee County's city water comes from Lake Manatee. Some ground water is added in. The City of Bradenton runs its own system. It draws on Ward Lake. Either way, most Bradenton homes get water with minerals in it. Over the years, the minerals leave grit in the tank. Grit most often causes popping sounds in an old unit. It also makes the tank slow to heat back up.</p>
+        <p>Being near the coast adds one more thing. Inland towns don't deal with it as much. Salt air is hard on metal outside. In homes near the water, we look closely at fittings and hook-ups. We check the outside of the tank, too. A unit can look fine at a glance. But rust may be starting where the pipes join. It costs much less to catch it on a normal visit. It costs more to find it when a fitting fails.</p>
         <h3>Nearby Areas We Also Serve</h3>
-        <p>In addition to Bradenton, we regularly serve <a href="/locations/lakewood-ranch">Lakewood Ranch</a>, <a href="/locations#palmetto">Palmetto</a>, and <a href="/locations#parrish">Parrish</a>. Not sure if your address qualifies? Just call or text and ask.</p>
+        <p>We also serve towns near Bradenton. We go to <a href="/locations/lakewood-ranch">Lakewood Ranch</a>, <a href="/locations#palmetto">Palmetto</a>, and <a href="/locations#parrish">Parrish</a> all the time. Not sure if we cover your address? Just call or text and ask.</p>
       </div>
     </div>
   </section>
@@ -112,33 +112,33 @@ updatedAt: 2026-10-31
 
 ## How a Water Heater Installation Works in Bradenton
 
-A replacement in a Bradenton home usually takes a few hours. We shut off the water and the gas or electric supply, drain the old tank, disconnect it and haul it away. The new unit gets fresh supply connections, a new temperature and pressure relief valve with its discharge line routed correctly, and a check of the drain pan. On a gas unit we make sure the venting draws properly instead of assuming the old setup still meets code. Then we fill the tank, purge the air from the lines and test the hot water at a tap before we leave.
+A new water heater here most often takes a few hours. First we shut off the water. We shut off the gas or power, too. We drain the old tank. We unhook it and haul it away. The new unit gets new water hook-ups. It gets a new temperature and pressure relief valve. Its drain line is run the right way. We check the drain pan. On a gas unit, we make sure the vent works right. We don't assume the old setup still meets code. Then we fill the tank. We push the air out of the lines. We test the hot water at a tap before we leave.
 
-In Manatee County a replacement usually needs a permit and an inspection, and we pull it. In the older homes near the river, the old installation was often not up to today's code, so the new one may need a pan, a corrected discharge line or an expansion tank. We tell you about those items in the quote, not after the work starts. We install Bradford White, Rheem, A.O. Smith and Halo units, and every new installation includes a free 1-year maintenance visit. More detail is on our [water heater installation](/services/water-heater-installation) page.
+In Manatee County, a new water heater most often needs a permit. It needs an inspection, too. We get the permit. Older homes near the river often have an old setup. It may not meet today's code. So the new one may need a pan. It may need a fixed drain line or an expansion tank. We list those items in the quote. We don't spring them on you after work starts. We install Bradford White, Rheem, A.O. Smith and Halo units. Every new install comes with a free 1-year maintenance visit. Read more on our [water heater installation](/services/water-heater-installation) page.
 
 ## Gas and Electric Water Heater Replacement in Bradenton
 
-We replace gas and electric tanks all over Bradenton. If your home has gas, a new gas tank can usually go in the same spot, or we can talk through moving to a gas tankless unit. If your home is all-electric, the choice is a new electric tank or a heat pump (hybrid) unit, which collects heat from the surrounding air and moves it into the water. A hybrid needs room to breathe, so a garage suits it better than a small closed closet. In the bigger homes out toward State Road 64, we check whether the household has outgrown its old tank before we match it size for size.
+We swap out gas and electric tanks all over Bradenton. Does your house have gas? Then a new gas tank can often go in the same spot. Or we can talk about a gas tankless unit. Is your house all electric? Then you can pick a new electric tank. Or you can pick a heat pump (hybrid) unit. It pulls heat from the air around it. Then it moves that heat into the water. A hybrid needs room to breathe. So a garage suits it better than a small closet. Out toward State Road 64, homes are bigger. There, we check if the family has outgrown the old tank. We don't just match the old size.
 
 ## Water Heater Repair in Bradenton
 
-Not every Bradenton call ends with a new tank. If the water has gone lukewarm, the pilot won't stay lit or the relief valve keeps dripping, the fix is often a single part: an element, a thermostat, a thermocouple or a valve. We test first and tell you whether a [water heater repair in Bradenton](/services/water-heater-repair) is worth it on a heater of that age, whether it runs on gas, electricity or is a tankless unit.
+Not every Bradenton call ends with a new tank. Has the water gone lukewarm? Won't the pilot stay lit? Does the relief valve keep dripping? Then the fix is often just one part. It may be an element or a thermostat. It may be a thermocouple or a valve. We test first. Is your heater too old to fix? We'll tell you. Then you'll know if a [water heater repair in Bradenton](/services/water-heater-repair) is worth it. That goes for gas, electric and tankless units.
 
 ## Tankless Water Heater Installation in Bradenton, FL
 
-We install gas and electric tankless water heaters in Bradenton homes that want on-demand hot water and the floor space back. A tankless conversion can need a larger gas line, new venting or an electrical check, and a tight closet in an older downtown home is a different job from an open garage further east. We look at all of that during a free consultation with upfront pricing. [Learn more about tankless water heater installation](/services/tankless-water-heater-installation), or compare the options in our guide to [tank vs. tankless water heaters](/blog/tank-vs-tankless-water-heater-sarasota).
+We put in gas and electric tankless water heaters in Bradenton. They give you hot water on demand. They also free up floor space. Going tankless can take a bigger gas line. It may need a new vent or an electric check. A tight closet downtown is one kind of job. An open garage out east is another. We look at all of that during a free visit. You get fair prices up front. [Learn more about tankless water heater installation](/services/tankless-water-heater-installation). Or read our guide to [tank vs. tankless water heaters](/blog/tank-vs-tankless-water-heater-sarasota).
 
 ## Same-Day Water Heater Replacement in Bradenton
 
-When the hot water quits, you don't want to wait a week. Replacement units are typically kept in stock, and we offer [same-day water heater quotes and installation](/services/same-day-water-heaters) whenever our schedule allows. Call 941-393-1313 or text 941-876-5900 and you talk directly with our team, not a call center.
+When the hot water quits, you don't want to wait a week. We most often have new units in stock. We give [same-day water heater quotes and installation](/services/same-day-water-heaters) when our schedule allows. Call 941-393-1313 or text 941-876-5900. You talk right to our team, not a call center.
 
-## Helpful Reading for Bradenton Homeowners
+## Good Reads for Bradenton Homes
 
 - [Is it time to replace your water heater? 7 warning signs](/blog/7-signs-its-time-to-replace-your-water-heater)
 - [How old is too old? Water heater age and Florida home insurance](/blog/water-heater-age-florida-home-insurance)
 - [The Florida 4-point inspection and your water heater](/blog/florida-4-point-inspection-water-heater)
 
-Just east of town, we also handle [water heater installation in Lakewood Ranch](/locations/lakewood-ranch).
+Just east of town, we also do [water heater installation in Lakewood Ranch](/locations/lakewood-ranch).
 
 </div>
 </div>
@@ -152,24 +152,24 @@ Just east of town, we also handle [water heater installation in Lakewood Ranch](
       </div>
       <div class="faq-list" style="max-width:820px;margin:0 auto;">
         <div class="faq-item">
-          <button class="faq-q" aria-expanded="false">Do you serve both downtown Bradenton and East Bradenton?<svg class="plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"></path></svg></button>
-          <div class="faq-a"><div class="faq-a-inner"><p>Yes — we regularly work throughout Bradenton, from the historic riverfront neighborhoods to the newer communities near the Lakewood Ranch border.</p></div></div>
+          <button class="faq-q" aria-expanded="false">Do you serve downtown Bradenton and East Bradenton?<svg class="plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"></path></svg></button>
+          <div class="faq-a"><div class="faq-a-inner"><p>Yes. We work all over Bradenton. We work in the old homes by the river. We work in the newer homes near Lakewood Ranch, too.</p></div></div>
         </div>
         <div class="faq-item">
-          <button class="faq-q" aria-expanded="false">What size water heater does a larger Bradenton home need?<svg class="plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"></path></svg></button>
-          <div class="faq-a"><div class="faq-a-inner"><p>It depends on bathroom count and peak usage — we size every installation to your actual household during a free, honest consultation, not a generic estimate.</p></div></div>
+          <button class="faq-q" aria-expanded="false">What size water heater does a big Bradenton home need?<svg class="plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"></path></svg></button>
+          <div class="faq-a"><div class="faq-a-inner"><p>It depends on how many bathrooms you have. It also depends on how much hot water you use at once. We size every unit to your own family. We do it during a free, honest visit. We don't use a one-size guess.</p></div></div>
         </div>
         <div class="faq-item">
           <button class="faq-q" aria-expanded="false">Can you do same-day service in Bradenton?<svg class="plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"></path></svg></button>
-          <div class="faq-a"><div class="faq-a-inner"><p>Bradenton is within our regular service area, and we offer same-day quotes and installation whenever possible. Call 941-393-1313 or text 941-876-5900 to check availability.</p></div></div>
+          <div class="faq-a"><div class="faq-a-inner"><p>Yes. This town is in our usual area. We give same-day quotes and installs when we can. Call 941-393-1313 or text 941-876-5900. We'll tell you when we can come.</p></div></div>
         </div>
         <div class="faq-item">
-          <button class="faq-q" aria-expanded="false">Do you install both gas and electric water heaters in Bradenton?<svg class="plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"></path></svg></button>
-          <div class="faq-a"><div class="faq-a-inner"><p>Yes. We install gas and electric tank water heaters, gas and electric tankless units, and heat pump (hybrid) water heaters, and we remove and dispose of your old unit.</p></div></div>
+          <button class="faq-q" aria-expanded="false">Do you put in gas and electric water heaters in Bradenton?<svg class="plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"></path></svg></button>
+          <div class="faq-a"><div class="faq-a-inner"><p>Yes. We install gas and electric tank water heaters. We install gas and electric tankless units. We install heat pump (hybrid) water heaters, too. And we haul away your old unit.</p></div></div>
         </div>
         <div class="faq-item">
-          <button class="faq-q" aria-expanded="false">Does a water heater replacement in Bradenton need a permit?<svg class="plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"></path></svg></button>
-          <div class="faq-a"><div class="faq-a-inner"><p>Usually, yes. A replacement normally needs a permit and an inspection across most of Manatee County, and a licensed contractor pulls it rather than skipping it. We include that in the quote.</p></div></div>
+          <button class="faq-q" aria-expanded="false">Does a new water heater in Bradenton need a permit?<svg class="plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"></path></svg></button>
+          <div class="faq-a"><div class="faq-a-inner"><p>Most often, yes. In most of Manatee County, a new water heater needs a permit. It needs an inspection, too. A licensed contractor gets the permit. They don't skip it. We put that in the quote.</p></div></div>
         </div>
       </div>
     </div>
@@ -179,7 +179,7 @@ Just east of town, we also handle [water heater installation in Lakewood Ranch](
       <div class="cta-band">
         <div>
           <h2>Need a Plumber in Bradenton, FL?</h2>
-          <p>Call or text now for a same-day quote, or request a free estimate online.</p>
+          <p>Call or text now for a same-day quote. Or ask for a free estimate online.</p>
         </div>
         <div class="cta-actions">
           <a class="btn btn-gold" href="tel:+19413931313" onclick="if(typeof gtag==='function')gtag('event','call_click',{'event_category':'engagement','event_label':'area_bradenton_cta_phone_button'})">Call 941-393-1313</a>

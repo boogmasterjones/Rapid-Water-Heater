@@ -8,7 +8,7 @@ import { site } from '../../lib/site';
 const posts = await getPosts();
 const jsonLd = [breadcrumbSchema([{ name: 'Home', path: '/' }, { name: 'Blog', path: '/blog' }])];
 const title = "Plumbing & Water Heater Blog | Rapid Water Heater LLC";
-const description = "Practical, honest advice from Rapid Water Heater LLC on keeping your hot water reliable, written for Sarasota-area homeowners.";
+const description = "Water heater tips from the Rapid Water Heater team. We are plumbers. We help you keep your hot water on. We serve homes near Sarasota, FL.";
 ---
 
 <Base title={title} description={description} jsonLd={jsonLd}>
@@ -16,7 +16,7 @@ const description = "Practical, honest advice from Rapid Water Heater LLC on kee
     <div class="container">
       <div class="breadcrumbs"><a href="/">Home</a><span class="sep">/</span><span aria-current="page">Blog</span></div>
       <h1>Plumbing &amp; Water Heater Tips</h1>
-      <p>Practical, honest advice from Rapid Water Heater LLC on keeping your hot water reliable — written for Sarasota-area homeowners, not search engines.</p>
+      <p>Honest, useful tips from our family on keeping your hot water working. We write them for homes in the Sarasota area, not for search engines.</p>
       <CtaRow label="blog_section_cta_1_phone_button" align="start" />
     </div>
   </section>
@@ -35,7 +35,7 @@ const description = "Practical, honest advice from Rapid Water Heater LLC on kee
       <div class="cta-band">
         <div>
           <h2>Have a Question We Didn't Cover?</h2>
-          <p>Call or text us directly — we're happy to talk through your specific situation before you book anything.</p>
+          <p>Call or text us. We're happy to talk through your problem before you book anything.</p>
         </div>
         <div class="cta-actions">
           <a class="btn btn-gold" href="tel:+19413931313" onclick="if(typeof gtag==='function')gtag('event','call_click',{'event_category':'engagement','event_label':'blog_hub_cta_phone_button'})">Call 941-393-1313</a>

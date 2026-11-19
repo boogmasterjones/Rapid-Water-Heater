@@ -1,7 +1,7 @@
 {
   "fallback": {
     "title": "Real People, Local Family",
-    "lede": "The plumbers behind every article are the same family that shows up at your door.",
+    "lede": "The plumbers who write these posts are the family who come to your door.",
     "link": true,
     "images": [
       {
@@ -25,7 +25,7 @@
   "pages": {
     "/": {
       "title": "Real People. Local Family.",
-      "lede": "Every Rapid Water Heater job is handled by the people whose name is on the van. Come meet the family.",
+      "lede": "The people whose name is on the van do every job. Come meet the family.",
       "link": true,
       "images": [
         {
@@ -71,7 +71,7 @@
     },
     "/services": {
       "title": "Our Team at Work",
-      "lede": "Hands-on plumbers who show up on time, explain your options, and do the job right.",
+      "lede": "We show up on time. We explain your choices. We do the job right.",
       "link": false,
       "images": [
         {
@@ -94,7 +94,7 @@
     },
     "/services/water-heater-installation": {
       "title": "Water Heater Installs, Done Right",
-      "lede": "Josh and Pat installing and testing a tank water heater, start to finish.",
+      "lede": "Josh and Pat put in and test a tank water heater, start to finish.",
       "link": false,
       "images": [
         {
@@ -116,7 +116,7 @@
       ]
     },
     "/services/tankless-water-heater-installation": {
-      "title": "Careful, Code-Compliant Installs",
+      "title": "Careful Installs, Done to Code",
       "lede": "Our team sizes, installs, and tests every system before we leave.",
       "link": false,
       "images": [
@@ -140,7 +140,7 @@
     },
     "/services/water-heater-repair": {
       "title": "Tested Before Anything Gets Replaced",
-      "lede": "Josh and Pat check the elements, wiring and controls with a meter before they quote a repair.",
+      "lede": "Josh and Pat test the parts and wiring with a meter. Then they quote the repair.",
       "link": false,
       "images": [
         {
@@ -163,7 +163,7 @@
     },
     "/services/same-day-water-heaters": {
       "title": "Fast Response, Same-Day Installs",
-      "lede": "We load the van and get your hot water running again as quickly as we can.",
+      "lede": "We load the van. Then we get your hot water back as fast as we can.",
       "link": false,
       "images": [
         {
@@ -186,7 +186,7 @@
     },
     "/services/drain-cleaning": {
       "title": "Drain Cleaning in Action",
-      "lede": "Professional drain machines and camera inspections to clear and diagnose stubborn clogs.",
+      "lede": "We use real drain machines and cameras. They help us find and clear tough clogs.",
       "link": false,
       "images": [
         {
@@ -209,7 +209,7 @@
     },
     "/services/emergency-plumbing": {
       "title": "Here When You Need Us",
-      "lede": "A real local family that picks up the phone and shows up when something goes wrong.",
+      "lede": "We are a real local family. We pick up the phone, and we show up when things go wrong.",
       "link": false,
       "images": [
         {
@@ -255,7 +255,7 @@
     },
     "/locations/bradenton": {
       "title": "Serving Bradenton Families",
-      "lede": "Local, family-owned, and ready to help Bradenton homeowners.",
+      "lede": "Local, family-owned, and ready to help homes in Bradenton.",
       "link": false,
       "images": [
         {
@@ -278,7 +278,7 @@
     },
     "/locations/lakewood-ranch": {
       "title": "Serving Lakewood Ranch Families",
-      "lede": "Local, family-owned, and ready to help Lakewood Ranch homeowners.",
+      "lede": "Local, family-owned, and ready to help homes in Lakewood Ranch.",
       "link": false,
       "images": [
         {
@@ -301,7 +301,7 @@
     },
     "/locations/north-port": {
       "title": "Serving North Port Families",
-      "lede": "Local, family-owned, and ready to help North Port homeowners.",
+      "lede": "Local, family-owned, and ready to help homes in North Port.",
       "link": false,
       "images": [
         {
@@ -324,7 +324,7 @@
     },
     "/locations/port-charlotte": {
       "title": "Serving Port Charlotte Families",
-      "lede": "Local, family-owned, and ready to help Port Charlotte homeowners.",
+      "lede": "Local, family-owned, and ready to help homes in Port Charlotte.",
       "link": false,
       "images": [
         {
@@ -347,7 +347,7 @@
     },
     "/locations/punta-gorda": {
       "title": "Serving Punta Gorda Families",
-      "lede": "Local, family-owned, and ready to help Punta Gorda homeowners.",
+      "lede": "Local, family-owned, and ready to help homes in Punta Gorda.",
       "link": false,
       "images": [
         {
@@ -370,7 +370,7 @@
     },
     "/locations/venice": {
       "title": "Serving Venice Families",
-      "lede": "Local, family-owned, and ready to help Venice homeowners.",
+      "lede": "Local, family-owned, and ready to help homes in Venice.",
       "link": false,
       "images": [
         {
@@ -416,7 +416,7 @@
     },
     "/contact": {
       "title": "Talk to a Real Person",
-      "lede": "Catherine, Josh, and Pat are the ones who answer, schedule, and show up.",
+      "lede": "Catherine, Josh and Pat answer the phone. They set the time and show up.",
       "link": true,
       "images": [
         {
@@ -462,7 +462,7 @@
     },
     "/blog/7-signs-its-time-to-replace-your-water-heater": {
       "title": "Water Heater Checkups, Done by Pros",
-      "lede": "Josh and Pat inspecting and testing a water heater on the job.",
+      "lede": "Josh and Pat check and test a water heater on the job.",
       "link": false,
       "images": [
         {
@@ -507,8 +507,8 @@
       ]
     },
     "/blog/why-does-my-water-heater-keep-running-out-of-hot-water": {
-      "title": "Troubleshooting Hot Water Problems",
-      "lede": "Testing, diagnosing, and fixing water heaters is what we do every day.",
+      "title": "Finding Hot Water Problems",
+      "lede": "We test, find and fix water heater problems every day.",
       "link": false,
       "images": [
         {

@@ -1,8 +1,8 @@
 ---
 title: "Meet the Rapid Water Heater Family | Sarasota, FL Plumbers"
-description: "Meet the family behind Rapid Water Heater LLC: Josh, Pat (47-year master plumber), Catherine, and future plumbers Callahan & Lewis. Local, family-owned, based in Venice, FL."
+description: "Meet our local team in Venice, FL. We are family-owned. Pat is our master plumber. He has 47 years on the job. Josh and Catherine are here, too."
 heading: "Meet the Rapid Water Heater Family"
-subheading: "Rapid Water Heater is a real family business. When you call us, you get the people whose name is on the van, and a couple of future plumbers who take their job very seriously."
+subheading: "We are a real family business. When you call us, you get the people whose name is on the van. You also get a couple of future plumbers who take their job very seriously."
 path: "/family"
 image: "/images/photos/150-whole-family-team-in-front-of-van.jpg"
 imageAlt: "The whole Rapid Water Heater family and team in yellow shirts in front of the company van"
@@ -12,7 +12,7 @@ imageAlt: "The whole Rapid Water Heater family and team in yellow shirts in fron
     <div class="container">
       <div class="breadcrumbs"><a href="/">Home</a><span class="sep">/</span><a href="/about">About</a><span class="sep">/</span><span aria-current="page">Meet the Family</span></div>
       <h1>Meet the Rapid Water Heater Family</h1>
-      <p>Rapid Water Heater is a real family business. When you call us, you get the people whose name is on the van, and a couple of future plumbers who take their job very seriously.</p>
+      <p>We are a real family business. When you call us, you get the people whose name is on the van. You also get a couple of future plumbers who take their job very seriously.</p>
     </div>
   </section>
 
@@ -22,12 +22,12 @@ imageAlt: "The whole Rapid Water Heater family and team in yellow shirts in fron
       <div class="section-head center">
         <span class="kicker">The People Behind the Name</span>
         <h2>Family-Owned, Hands-On, Local</h2>
-        <p>Every job is tied to our family's name and reputation. That's why you'll see us on the job, explaining your options plainly and doing the work right the first time.</p>
+        <p>Every job is tied to our family's name and good name. That's why you'll see us on the job. We explain your choices plainly. And we do the work right the first time.</p>
       </div>
       <div class="grid grid-3 family-people">
-        <figure class="family-card"><img sizes="(max-width: 760px) 92vw, (max-width: 1180px) 31vw, 360px" src="/images/photos/110-portrait-josh.jpg" width="1066" height="1600" alt="Portrait of Josh Kwekel, plumber at Rapid Water Heater LLC" loading="lazy" decoding="async"><figcaption><span class="family-role">Plumber</span><h3>Josh Kwekel</h3><p>Josh is a plumber with Rapid Water Heater and is on the job with the team every day, from water heater installs to drain cleaning.</p></figcaption></figure>
-        <figure class="family-card"><img sizes="(max-width: 760px) 92vw, (max-width: 1180px) 31vw, 360px" src="/images/photos/112-portrait-pat.jpg" width="1066" height="1600" alt="Portrait of Pat, master plumber with 47 years of experience at Rapid Water Heater" loading="lazy" decoding="async"><figcaption><span class="family-role">Master Plumber</span><h3>Pat</h3><p>Pat brings 47 years of plumbing experience to every job. When a problem is tricky, he's the one who has seen it before and knows how to fix it right.</p></figcaption></figure>
-        <figure class="family-card"><img sizes="(max-width: 760px) 92vw, (max-width: 1180px) 31vw, 360px" src="/images/photos/111-portrait-catherine.jpg" width="1067" height="1600" alt="Portrait of Catherine, office manager and call taker at Rapid Water Heater" loading="lazy" decoding="async"><figcaption><span class="family-role">Office Manager &amp; Call Taker</span><h3>Catherine</h3><p>Catherine is the friendly voice you reach when you call. She keeps the schedule running and makes sure every customer gets a quick, honest answer.</p></figcaption></figure>
+        <figure class="family-card"><img sizes="(max-width: 760px) 92vw, (max-width: 1180px) 31vw, 360px" src="/images/photos/110-portrait-josh.jpg" width="1066" height="1600" alt="Portrait of Josh Kwekel, plumber at Rapid Water Heater LLC" loading="lazy" decoding="async"><figcaption><span class="family-role">Plumber</span><h3>Josh Kwekel</h3><p>Josh is a plumber with Rapid Water Heater. He is on the job with the team every day. His work runs from water heater installs to drain cleaning.</p></figcaption></figure>
+        <figure class="family-card"><img sizes="(max-width: 760px) 92vw, (max-width: 1180px) 31vw, 360px" src="/images/photos/112-portrait-pat.jpg" width="1066" height="1600" alt="Portrait of Pat, master plumber with 47 years of experience at Rapid Water Heater" loading="lazy" decoding="async"><figcaption><span class="family-role">Master Plumber</span><h3>Pat</h3><p>Pat brings 47 years of plumbing know-how to every job. Is a problem tricky? He is the one who has seen it before. And he knows how to fix it right.</p></figcaption></figure>
+        <figure class="family-card"><img sizes="(max-width: 760px) 92vw, (max-width: 1180px) 31vw, 360px" src="/images/photos/111-portrait-catherine.jpg" width="1067" height="1600" alt="Portrait of Catherine, office manager and call taker at Rapid Water Heater" loading="lazy" decoding="async"><figcaption><span class="family-role">Office Manager &amp; Call Taker</span><h3>Catherine</h3><p>Catherine is the friendly voice you reach when you call. She keeps the schedule running. She makes sure every customer gets a quick, honest answer.</p></figcaption></figure>
       </div>
     </div>
   </section>
@@ -37,8 +37,8 @@ imageAlt: "The whole Rapid Water Heater family and team in yellow shirts in fron
       <div>
         <span class="kicker">Future Plumbers</span>
         <h2>Callahan &amp; Lewis</h2>
-        <p>Josh and Catherine's two boys, Callahan and Lewis, are never far from the action. They've got their own yellow Rapid Water Heater shirts, and they've been known to hold a wrench, inspect a toilet tank, and supervise from inside a bathtub.</p>
-        <p>Growing up around the business is a big part of why we care about doing things the right way. We're building something for the next generation of the family, not just the next service call.</p>
+        <p>Callahan and Lewis are Josh and Catherine's two boys. They are never far from the action. They've got their own yellow Rapid Water Heater shirts. They've been known to hold a wrench and check a toilet tank. They even keep an eye on things from inside a bathtub.</p>
+        <p>The boys are growing up around the business. That is a big part of why we care about doing things the right way. We're building something for the next generation of the family. It is not just about the next service call.</p>
         <p>Our slogan says it best: <strong>Hot water now. No monkey business!</strong></p>
       </div>
       <div class="family-duo"><img sizes="(max-width: 900px) 46vw, 270px" src="/images/photos/118-boys-portrait-yellow-shirts.jpg" width="1600" height="1067" alt="Callahan and Lewis, future plumbers, wearing Rapid Water Heater yellow shirts with arms crossed" loading="lazy" decoding="async"><img sizes="(max-width: 900px) 46vw, 270px" src="/images/photos/181-boys-portrait-by-van.jpg" width="1066" height="1600" alt="A young boy in a Rapid Water Heater shirt standing in front of the company van" loading="lazy" decoding="async"></div>
@@ -50,7 +50,7 @@ imageAlt: "The whole Rapid Water Heater family and team in yellow shirts in fron
       <div class="section-head center">
         <span class="kicker">On the Job</span>
         <h2>How We Work</h2>
-        <p>From water heater installs to drain cleaning and camera inspections, we take the time to do it properly and explain what we're doing.</p>
+        <p>We do water heater installs, drain cleaning and camera checks. On each job, we take the time to do it right. And we explain what we're doing.</p>
       </div>
       <div class="family-gallery">
         <img sizes="(max-width: 900px) 46vw, 280px" src="/images/photos/131-josh-and-pat-water-heater-install.jpg" width="1600" height="1067" alt="Josh and Pat installing a tank water heater" loading="lazy" decoding="async">

@@ -1,8 +1,8 @@
 ---
 title: "Service Areas | Rapid Water Heater, Southwest FL"
-description: "Rapid Water Heater LLC serves Sarasota, Venice, Bradenton, Lakewood Ranch, North Port, Punta Gorda & more across Southwest Florida."
+description: "Find your town. We serve Sarasota, Venice and Bradenton. We go to North Port, Punta Gorda and more, too. Call Rapid Water Heater to check."
 heading: "Plumbing Service Areas in Southwest Florida"
-subheading: "Rapid Water Heater LLC proudly serves homeowners throughout Sarasota, Manatee, and Charlotte counties with responsive service, honest recommendations, and dependable workmanship."
+subheading: "Rapid Water Heater LLC serves homes across Sarasota, Manatee, and Charlotte counties. We come fast, give honest advice, and do work that lasts."
 path: "/locations"
 ---
 
@@ -10,13 +10,13 @@ path: "/locations"
     <div class="container">
       <div class="breadcrumbs"><a href="/">Home</a><span class="sep">/</span><span aria-current="page">Service Areas</span></div>
       <h1>Plumbing Service Areas in Southwest Florida</h1>
-      <p>Rapid Water Heater LLC proudly serves homeowners throughout Sarasota, Manatee, and Charlotte counties with responsive service, honest recommendations, and dependable workmanship.</p>
+      <p>Rapid Water Heater LLC serves homes across Sarasota, Manatee, and Charlotte counties. We come fast, give honest advice, and do work that lasts.</p>
     </div>
   </section>
   <section>
     <div class="container">
       <div class="content-block" style="max-width:900px;margin-bottom:8px;">
-        <p>We're committed to helping families throughout the region enjoy reliable plumbing systems and consistent access to hot water. Browse the communities we serve below — and if yours isn't listed, <a href="/contact">contact our team</a> to check availability.</p>
+        <p>We want every family here to have good pipes and hot water. Look for your town below. Don't see it? <a href="/contact">Contact our team</a> to check if we can come.</p>
       </div>
     </div>
   </section>
@@ -26,78 +26,78 @@ path: "/locations"
         <div class="card" id="sarasota">
           <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg></div>
           <h3>Sarasota, FL</h3>
-          <p>Just up the road from our Venice base and a big part of our service area — from downtown and Siesta Key to St. Armands Circle and Lido Key, we handle water heater installation and plumbing repairs across the city.</p>
+          <p>It is just up the road from our Venice base. It is a big part of our area. We do water heater installation and plumbing repairs all over the city. We go to downtown, Siesta Key, St. Armands Circle and Lido Key.</p>
         </div>
         <div class="card" id="venice">
           <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg></div>
           <h3>Venice, FL</h3>
-          <p>Our home base. From Venice Island's historic bungalows to newer construction near Laurel Road, we install and service water heaters suited to both older and modern plumbing systems.</p>
+          <p>This is our home base. We work in old bungalows on Venice Island. We work in new homes near Laurel Road. Our water heaters fit old pipes and new pipes.</p>
           <a class="card-link" href="/locations/venice">View Venice page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"></path></svg></a>
         </div>
         <div class="card" id="bradenton">
           <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg></div>
           <h3>Bradenton, FL</h3>
-          <p>Serving neighborhoods along the Manatee River and near the Bradenton Riverwalk with dependable water heater and drain service.</p>
+          <p>We serve homes along the Manatee River and near the Bradenton Riverwalk. We give solid water heater and drain service.</p>
           <a class="card-link" href="/locations/bradenton">View Bradenton page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"></path></svg></a>
         </div>
         <div class="card" id="lakewood-ranch">
           <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg></div>
           <h3>Lakewood Ranch, FL</h3>
-          <p>From Waterside to Main Street, we install water heaters sized for the larger homes common throughout this growing community.</p>
+          <p>We work from Waterside to Main Street. This town keeps growing, and many homes here are big. We put in water heaters sized for them.</p>
           <a class="card-link" href="/locations/lakewood-ranch">View Lakewood Ranch page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"></path></svg></a>
         </div>
         <div class="card" id="wellen-park">
           <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg></div>
           <h3>Wellen Park, FL</h3>
-          <p>Serving the new construction surrounding downtown Wellen Park and CoolToday Park with same-day installation availability.</p>
+          <p>We serve the new homes around downtown Wellen Park and CoolToday Park. Same-day installation is often open.</p>
         </div>
         <div class="card" id="englewood">
           <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg></div>
           <h3>Englewood, FL</h3>
-          <p>From inland neighborhoods to homes near Manasota Key, we handle both mainland and coastal plumbing installations.</p>
+          <p>We work in homes inland and in homes near Manasota Key. We do plumbing jobs on the mainland and by the coast.</p>
         </div>
         <div class="card" id="nokomis">
           <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg></div>
           <h3>Nokomis, FL</h3>
-          <p>Serving homes throughout Nokomis, including neighborhoods near Nokomis Beach and Laurel Road.</p>
+          <p>We serve homes all over Nokomis. That takes in homes near Nokomis Beach and Laurel Road.</p>
         </div>
         <div class="card" id="north-port">
           <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg></div>
           <h3>North Port, FL</h3>
-          <p>One of the fastest-growing cities in the state — we install water heaters in both established neighborhoods and new-construction homes.</p>
+          <p>It is one of the fastest-growing cities in the state. We put in water heaters in older homes and brand new ones.</p>
           <a class="card-link" href="/locations/north-port">View North Port page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"></path></svg></a>
         </div>
         <div class="card" id="rotonda-west">
           <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg></div>
           <h3>Rotonda West, FL</h3>
-          <p>Serving the distinctive circular community and surrounding golf-course neighborhoods with reliable plumbing service.</p>
+          <p>We serve the round town and the golf course homes around it. You get plumbing work you can count on.</p>
         </div>
         <div class="card" id="port-charlotte">
           <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg></div>
           <h3>Port Charlotte, FL</h3>
-          <p>From neighborhoods along Charlotte Harbor to inland communities, we provide water heater installation and drain service throughout Port Charlotte.</p>
+          <p>We work from homes on Charlotte Harbor to homes inland. We do water heater installation and drain service all over Port Charlotte.</p>
           <a class="card-link" href="/locations/port-charlotte">View Port Charlotte page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"></path></svg></a>
         </div>
         <div class="card" id="punta-gorda">
           <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg></div>
           <h3>Punta Gorda, FL</h3>
-          <p>Serving historic downtown Punta Gorda and the surrounding waterfront neighborhoods along Charlotte Harbor.</p>
+          <p>We serve old downtown Punta Gorda. We also serve the homes by the water on Charlotte Harbor.</p>
           <a class="card-link" href="/locations/punta-gorda">View Punta Gorda page <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"></path></svg></a>
         </div>
         <div class="card" id="arcadia">
           <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg></div>
           <h3>Arcadia, FL</h3>
-          <p>We extend our same-day service commitment to homeowners in Arcadia and the surrounding DeSoto County area.</p>
+          <p>Our same-day service goes to homes in Arcadia, too. It also covers the rest of DeSoto County.</p>
         </div>
         <div class="card" id="palmetto">
           <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg></div>
           <h3>Palmetto, FL</h3>
-          <p>Serving the historic riverfront district and newer neighborhoods along the north side of the Manatee River.</p>
+          <p>We serve the old part of town by the river. We also serve new homes north of the Manatee River.</p>
         </div>
         <div class="card" id="parrish">
           <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg></div>
           <h3>Parrish, FL</h3>
-          <p>Serving the fast-growing community around Fort Hamer with water heater installation for new and existing homes alike.</p>
+          <p>This town around Fort Hamer is growing fast. We put in water heaters in new and older homes.</p>
         </div>
       </div>
     </div>
@@ -106,7 +106,7 @@ path: "/locations"
     <div class="container">
       <div class="content-block" style="max-width:900px;">
         <h2>Don't See Your Community?</h2>
-        <p>Our service area continues to grow. If your city or neighborhood isn't listed above, call 941-393-1313 or text 941-876-5900 or use our <a href="/contact">contact form</a> to check availability — we're often able to serve homes just outside our standard map.</p>
+        <p>Our area keeps growing. Is your town not on the list? Call 941-393-1313 or text 941-876-5900. You can also use our <a href="/contact">contact form</a>. We can often serve homes just past our usual map.</p>
       </div>
     </div>
   </section>

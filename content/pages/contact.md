@@ -1,8 +1,8 @@
 ---
 title: "Contact Us | Rapid Water Heater LLC | Sarasota, FL Plumbing"
-description: "Contact Rapid Water Heater LLC for a free estimate on water heater installation or plumbing service in Sarasota, Venice, Bradenton & Southwest Florida."
+description: "Call or write to Rapid Water Heater for a free estimate. We put in water heaters and fix pipes near Sarasota, FL. We will get back to you fast."
 heading: "Contact Rapid Water Heater LLC"
-subheading: "Call, text, or send us a message — we'll get back to you fast with an honest, upfront quote."
+subheading: "Call, text, or send us a message. We'll get back to you fast with an honest, upfront quote."
 path: "/contact"
 ---
 
@@ -10,14 +10,14 @@ path: "/contact"
     <div class="container">
       <div class="breadcrumbs"><a href="/">Home</a><span class="sep">/</span><span aria-current="page">Contact</span></div>
       <h1>Contact Rapid Water Heater LLC</h1>
-      <p>Call, text, or send us a message — we'll get back to you fast with an honest, upfront quote.</p>
+      <p>Call, text, or send us a message. We'll get back to you fast with an honest, upfront quote.</p>
     </div>
   </section>
   <section class="section-cream" id="quote">
     <div class="container">
       <div class="section-head">
         <span class="kicker">Free Estimate</span>
-        <h2>Request a Quote Today!</h2>
+        <h2>Ask for a Quote Today!</h2>
       </div>
       <div class="quote-layout">
         <div class="quote-card">
@@ -26,11 +26,11 @@ path: "/contact"
         <div class="quote-chat">
           <span class="kicker">Let's Chat</span>
           <h2>Let's Get in Touch!</h2>
-          <p>Contact us today to receive a free estimate for your property. Fill out the form or call now, and we'll be happy to help with scheduling, pricing, or any questions about the process.</p>
+          <p>Reach out today to get a free estimate for your property. Fill out the form or call now. We'll be glad to help you set a time. We can also help with prices or any questions about how it works.</p>
           <a href="tel:+19413931313" class="btn btn-gold" onclick="if(typeof gtag==='function')gtag('event','call_click',{'event_category':'engagement','event_label':'quote_section_phone_button'})">Call 941-393-1313</a>
           <div class="quote-trust">
             <span class="item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"></path><circle cx="12" cy="12" r="9"></circle></svg> Licensed &amp; Family-Owned</span>
-            <span class="item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"></circle><line x1="12" y1="8" x2="12" y2="16"></line><line x1="8" y1="12" x2="16" y2="12"></line></svg> Free, No-Obligation Estimates</span>
+            <span class="item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"></circle><line x1="12" y1="8" x2="12" y2="16"></line><line x1="8" y1="12" x2="16" y2="12"></line></svg> Free Estimates, No Strings</span>
             <span class="item"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.7 7-6.3-3.8L6 21l1.7-7L2.3 9.2l7.1-.6z"></path></svg> 5.0 Rating on Google</span>
           </div>
         </div>

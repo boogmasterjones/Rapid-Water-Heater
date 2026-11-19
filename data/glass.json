@@ -10,14 +10,14 @@
     "eyebrow": "Licensed Florida Plumbing Contractor",
     "shimmer": "Sarasota, FL",
     "photo": "/images/photos/130-josh-and-pat-water-heater-install.jpg",
-    "photoAlt": "Josh and Pat of Rapid Water Heater checking a newly installed water heater",
+    "photoAlt": "Josh and Pat of Rapid Water Heater checking a new water heater",
     "photoPosition": "58% 50%",
     "chips": [
-      "Same-day when possible",
+      "Same-day when we can",
       "Licensed & family-owned"
     ],
     "primaryLabel": "Call for Same-Day Service",
-    "secondaryLabel": "Request a Free Estimate"
+    "secondaryLabel": "Get a Free Estimate"
   },
   "gallery": {
     "kicker": "Our work · Meet the family",
@@ -33,7 +33,7 @@
         "photos": [
           {
             "photo": "/images/photos/132-josh-and-pat-water-heater-install.jpg",
-            "alt": "Josh and Pat checking a newly installed tank water heater",
+            "alt": "Josh and Pat checking a new tank water heater",
             "caption": "Water heater installation"
           },
           {
@@ -48,7 +48,7 @@
           },
           {
             "photo": "/images/photos/038-josh-and-pat-tub-camera-inspection.jpg",
-            "alt": "Josh and Pat inspecting a drain with a camera next to a bathtub",
+            "alt": "Josh and Pat check a drain with a camera by a tub",
             "caption": "Drain camera inspection"
           },
           {
@@ -73,7 +73,7 @@
         "photos": [
           {
             "photo": "/images/photos/150-whole-family-team-in-front-of-van.jpg",
-            "alt": "The whole Rapid Water Heater family and team in yellow shirts in front of the company van",
+            "alt": "The Rapid Water Heater family in yellow shirts by the van",
             "caption": "The Rapid Water Heater family"
           },
           {
@@ -83,12 +83,12 @@
           },
           {
             "photo": "/images/photos/112-portrait-pat.jpg",
-            "alt": "Portrait of Pat, master plumber with 47 years of experience at Rapid Water Heater",
+            "alt": "Pat, our master plumber with 47 years of experience",
             "caption": "Pat · Master Plumber"
           },
           {
             "photo": "/images/photos/111-portrait-catherine.jpg",
-            "alt": "Portrait of Catherine, office manager and call taker at Rapid Water Heater",
+            "alt": "Catherine, our office manager, who takes your calls",
             "caption": "Catherine · Office Manager"
           },
           {
@@ -107,25 +107,25 @@
     "steps": [
       {
         "title": "You call.",
-        "text": "Call {phone} or send a request. Same-day appointments are available.",
+        "text": "Call {phone} or send a request. We can often come the same day.",
         "photo": "/images/photos/127-van-loading-equipment.jpg",
-        "alt": "A Rapid Water Heater plumber loading equipment at the back of the yellow company van"
+        "alt": "Our plumber loading tools into the back of the yellow van"
       },
       {
         "title": "We come out.",
-        "text": "Same-day quotes and installs whenever possible. Replacement units are typically kept in stock.",
+        "text": "Same-day quotes and installs when we can. We most often have new units in stock.",
         "photo": "/images/photos/038-josh-and-pat-tub-camera-inspection.jpg",
-        "alt": "Josh and Pat inspecting a drain with a camera next to a bathtub"
+        "alt": "Josh and Pat check a drain with a camera by a tub"
       },
       {
         "title": "A free estimate, upfront.",
-        "text": "Free estimates with upfront pricing, so you know the cost before any work begins.",
+        "text": "Free estimates with upfront prices. You know the cost before any work starts.",
         "photo": "/images/photos/107-josh-customer-handshake-kitchen.jpg",
         "alt": "Josh shaking hands with a homeowner in her kitchen"
       },
       {
         "title": "Installed right.",
-        "text": "Every install follows manufacturer specifications and Florida plumbing code.",
+        "text": "Every install follows the maker's specs and Florida plumbing code.",
         "photo": "/images/photos/131-josh-and-pat-water-heater-install.jpg",
         "alt": "Josh and Pat installing a tank water heater"
       },
