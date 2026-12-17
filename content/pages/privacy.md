@@ -6,14 +6,14 @@ path: "/privacy"
 ---
 
 <section class="page-hero">
-    <div class="container">
-      <div class="breadcrumbs"><a href="/">Home</a><span class="sep">/</span><span aria-current="page">Privacy Policy</span></div>
-      <h1>Privacy Policy</h1>
+<div class="container">
+<div class="breadcrumbs"><a href="/">Home</a><span class="sep">/</span><span aria-current="page">Privacy Policy</span></div>
+<h1>Privacy Policy</h1>
       <p>Last updated November 2026</p>
-    </div>
-  </section>
-  <section>
-    <div class="container legal-body">
+</div>
+</section>
+<section>
+<div class="container legal-body">
 
 This Privacy Policy describes how Rapid Water Heater LLC ("we," "us," or "our") collects, uses and protects your personal information when you use our website, call us, text us or request an estimate.
 
@@ -57,5 +57,5 @@ If we change this policy, we will post the new version on this page with a new "
 
 If you feel we are not following this Privacy Policy, please contact us right away: Rapid Water Heater LLC, (941) 393-1313, or the form on our [contact page](/contact).
 
-    </div>
-  </section>
+</div>
+</section>

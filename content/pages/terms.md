@@ -6,14 +6,14 @@ path: "/terms"
 ---
 
 <section class="page-hero">
-    <div class="container">
-      <div class="breadcrumbs"><a href="/">Home</a><span class="sep">/</span><span aria-current="page">Terms of Service</span></div>
-      <h1>Terms of Service</h1>
+<div class="container">
+<div class="breadcrumbs"><a href="/">Home</a><span class="sep">/</span><span aria-current="page">Terms of Service</span></div>
+<h1>Terms of Service</h1>
       <p>Last updated October 2026</p>
-    </div>
-  </section>
-  <section>
-    <div class="container legal-body">
+</div>
+</section>
+<section>
+<div class="container legal-body">
 
 By using this website or contacting Rapid Water Heater LLC ("we," "us," or "our") you agree to these terms.
 
@@ -42,5 +42,5 @@ The content on this site is ours and is for your personal, non-commercial use. W
 
 Rapid Water Heater LLC, (941) 393-1313, or the form on our [contact page](/contact).
 
-    </div>
-  </section>
+</div>
+</section>
