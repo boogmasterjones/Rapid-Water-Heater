@@ -46,7 +46,7 @@ noindex: true
         </div>
         <div class="card">
           <div class="card-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6.6 7.1.7-5.4 4.7 1.7 7-6.3-3.8L5.7 21.5l1.7-7L2 9.8l7.1-.7L12 2.5z"></path></svg></div>
-          <h3>5.0 on Google</h3>
+          <h3><span data-rv="rating">5.0</span> on Google</h3>
           <p>See what homeowners across Southwest Florida are saying about our work.</p>
           <a class="card-link" href="/reviews">Read our reviews <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"></path></svg></a>
         </div>

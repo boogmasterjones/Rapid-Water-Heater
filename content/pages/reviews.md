@@ -24,8 +24,8 @@ path: "/reviews"
             <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M12 2.5l2.9 6.6 7.1.7-5.4 4.7 1.7 7-6.3-3.8L5.7 21.5l1.7-7L2 9.8l7.1-.7L12 2.5z"></path></svg>
             <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M12 2.5l2.9 6.6 7.1.7-5.4 4.7 1.7 7-6.3-3.8L5.7 21.5l1.7-7L2 9.8l7.1-.7L12 2.5z"></path></svg>
           </div>
-          <strong style="font-size:1.3rem;">5.0 out of 5</strong>
-          <span>on Google</span>
+          <strong style="font-size:1.3rem;"><span data-rv="rating">5.0</span> out of 5</strong>
+          <span>on Google · <span data-rv="count">28</span> reviews</span>
         </div>
         <p style="max-width:52ch;">We're proud of our rating. We work every day to earn it. We do it with honest prices, clean installs and clear talk on every job.</p>
         <div class="hero-actions" style="justify-content:center;">

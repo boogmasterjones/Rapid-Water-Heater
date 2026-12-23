@@ -512,3 +512,13 @@ iframe { max-width: 100%; border-radius: var(--r-lg); }
 .sms-copy .sms-legal{margin:0 0 6px;padding:0;font:inherit;color:inherit;max-width:none}.sms-copy>.sms-legal{flex:1 0 100%;font-size:.85em;line-height:1.45;opacity:.9}
 .sms-copy .sms-links{display:inline-flex;flex-wrap:wrap;align-items:center;column-gap:.45em;min-height:44px}
 .sms-copy .sms-more[open]+.sms-links{display:none}
+
+/* "See more Google reviews": closed <details> under the review carousel (no layout shift); reviews-live.js adds newer ones. */
+.rv-more { max-width: 940px; margin: 30px auto 0; text-align: center; }
+.rv-more > summary { list-style: none; }
+.rv-more > summary::-webkit-details-marker { display: none; }
+.rv-extra { margin-top: 26px; text-align: left; }
+.rv-extra [data-rv-text]::before { content: '\201C'; }
+.rv-extra [data-rv-text]::after { content: '\201D'; }
+.rv-all { grid-column: 1 / -1; text-align: center; margin-top: 8px; }
+[data-rv-five][hidden] { display: none !important; }

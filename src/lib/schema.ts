@@ -49,13 +49,6 @@ export function businessSchema(cities: string[], serviceNames: string[]): JsonLd
     }),
     ...(business.sameAs.length > 0 && { sameAs: business.sameAs }),
     ...(business.googleMapsUrl && { hasMap: business.googleMapsUrl }),
-    ...(business.rating && {
-      aggregateRating: {
-        '@type': 'AggregateRating',
-        ratingValue: business.rating.value,
-        reviewCount: business.rating.count,
-      },
-    }),
   };
 }
 
